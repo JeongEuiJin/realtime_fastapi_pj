@@ -1,0 +1,45 @@
+{
+  "patients": [
+    {
+      "patient_id": "P001",
+      "name": "김민준",
+      "age": 72,
+      "gender": "male",
+      "condition": "cardiac",
+      "notes": "흉통 호소, 고혈압 병력"
+    },
+    {
+      "patient_id": "P002",
+      "name": "이서연",
+      "age": 34,
+      "gender": "female",
+      "condition": "respiratory",
+      "notes": "호흡곤란, 천식 병력"
+    },
+    {
+      "patient_id": "P003",
+      "name": "박도윤",
+      "age": 8,
+      "gender": "male",
+      "condition": "trauma",
+      "notes": "교통사고 외상"
+    },
+    {
+      "patient_id": "P004",
+      "name": "최수아",
+      "age": 55,
+      "gender": "female",
+      "condition": "general",
+      "notes": "복통, 발열"
+    },
+    {
+      "patient_id": "P005",
+      "name": "정현우",
+      "age": 45,
+      "gender": "male",
+      "condition": "trauma",
+      "notes": "낙상사고 두부외상"
+    }
+  ]
+}
+
