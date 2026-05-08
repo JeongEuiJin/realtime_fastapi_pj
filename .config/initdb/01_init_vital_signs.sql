@@ -15,7 +15,8 @@ CREATE TABLE IF NOT EXISTS vital_signs (
     CONSTRAINT vital_signs_bp_diastolic_chk CHECK (bp_diastolic BETWEEN 0 AND 200),
     CONSTRAINT vital_signs_spo2_chk         CHECK (spo2         BETWEEN 0 AND 100),
     CONSTRAINT vital_signs_rr_chk           CHECK (rr           BETWEEN 0 AND 80),
-    CONSTRAINT vital_signs_bt_chk           CHECK (bt           BETWEEN 20.00 AND 45.00)
+    CONSTRAINT vital_signs_bt_chk           CHECK (bt           BETWEEN 20.00 AND 45.00),
+    CONSTRAINT vital_signs_uniq             UNIQUE (patient_id, time)
 );
 
 SELECT create_hypertable(
